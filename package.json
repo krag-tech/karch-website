@@ -1,17 +1,26 @@
 {
-  "name": "new-karch-web",
+  "name": "karch-website",
   "type": "module",
-  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
-    "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.37.0",
-    "astro": "^5.6.1",
-    "sharp": "^0.34.2"
+    "@astrojs/starlight": "^0.43.4",
+    "@fontsource-variable/archivo": "^6.0.0",
+    "@fontsource-variable/hanken-grotesk": "^6.0.0",
+    "@fontsource-variable/jetbrains-mono": "^6.0.0",
+    "astro": "^7.5.3",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3"
   }
 }

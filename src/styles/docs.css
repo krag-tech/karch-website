@@ -1,0 +1,5 @@
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/jetbrains-mono';
+:root { --sl-font: 'Archivo Variable'; --sl-font-mono: 'JetBrains Mono Variable'; --sl-color-accent-low: #0a2a6b; --sl-color-accent: #2f74ff; --sl-color-accent-high: #bcd3ff; }
+:root[data-theme='light'] { --sl-color-accent-low: #dbe7ff; --sl-color-accent: #0b52e0; --sl-color-accent-high: #062a75; }
+h1, h2, h3, .site-title { font-stretch: 112%; letter-spacing: -0.02em; }
